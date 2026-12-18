@@ -1,0 +1,281 @@
+```html
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evan Basith — Content Creator & Aspiring Actor</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Syne for unique editorial feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Syne', 'sans-serif'],
+                    },
+                    colors: {
+                        obsidian: '#0F0F11',
+                        charcoal: '#1A1A1E',
+                        amberaccent: '#F59E0B',
+                        offwhite: '#F4F3EF',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-obsidian text-offwhite font-sans antialiased selection:bg-amberaccent selection:text-obsidian overflow-x-hidden">
+
+    <!-- Navigation Bar -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-obsidian/80 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+            <a href="#home" class="font-display font-bold text-lg tracking-tight text-offwhite flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-amberaccent inline-block animate-pulse"></span>
+                EVAN BASITH
+            </a>
+            <nav class="hidden md:flex items-center gap-8 text-sm text-white/70">
+                <a href="#tentang" class="hover:text-amberaccent transition-colors">Tentang</a>
+                <a href="#karya" class="hover:text-amberaccent transition-colors">Karya</a>
+                <a href="#pengalaman" class="hover:text-amberaccent transition-colors">Pengalaman</a>
+                <a href="#penghargaan" class="hover:text-amberaccent transition-colors">Penghargaan</a>
+                <a href="#kontak" class="px-4 py-2 rounded-full bg-offwhite text-obsidian font-medium hover:bg-amberaccent transition-colors">Hubungi</a>
+            </nav>
+            <!-- Mobile Menu Button -->
+            <button id="menuBtn" class="md:hidden p-2 text-offwhite hover:text-amberaccent transition-colors" aria-label="Buka Menu">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-charcoal border-b border-white/10 px-5 py-4 space-y-3 text-sm">
+            <a href="#tentang" class="block py-2 text-white/80 hover:text-amberaccent">Tentang</a>
+            <a href="#karya" class="block py-2 text-white/80 hover:text-amberaccent">Karya</a>
+            <a href="#pengalaman" class="block py-2 text-white/80 hover:text-amberaccent">Pengalaman</a>
+            <a href="#penghargaan" class="block py-2 text-white/80 hover:text-amberaccent">Penghargaan</a>
+            <a href="#kontak" class="block py-2 text-amberaccent font-medium">Hubungi Saya</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="pt-16">
+
+        <!-- Hero Section -->
+        <section id="home" class="relative min-h-[85vh] flex items-center py-16 sm:py-24 px-5 sm:px-8 border-b border-white/10">
+            <!-- Subtle Background Glow -->
+            <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-72 h-72 sm:w-96 sm:h-96 bg-amberaccent/10 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+                <div class="lg:col-span-8 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs sm:text-sm text-amberaccent font-medium">
+                        <i data-lucide="clapperboard" class="w-4 h-4"></i>
+                        <span>Siap Bergabung di Tim Content Creator & Akting</span>
+                    </div>
+
+                    <h1 class="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl leading-[1.08] tracking-tight">
+                        Cerita Visual & <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-amberaccent via-yellow-200 to-offwhite">Seni Peran.</span>
+                    </h1>
+
+                    <p class="text-white/70 text-base sm:text-lg max-w-2xl leading-relaxed">
+                        Halo, saya <strong class="text-offwhite font-semibold">Evan Basith</strong>. Lulusan <span class="text-offwhite">SMKN 1 Panyingkiran</span> jurusan <span class="text-offwhite">Broadcast</span> dengan pengalaman di produksi dokumenter, televisi, serta peran di depan kamera. Saya memadukan kedisiplinan kerja dengan kreativitas bercerita.
+                    </p>
+
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <a href="#karya" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-amberaccent text-obsidian font-semibold text-sm hover:bg-yellow-400 transition-all shadow-lg shadow-amberaccent/20">
+                            <i data-lucide="play-circle" class="w-4 h-4"></i>
+                            Lihat Karya Video
+                        </a>
+                        <a href="#kontak" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-white/5 border border-white/15 text-offwhite font-medium text-sm hover:bg-white/10 transition-all">
+                            <i data-lucide="mail" class="w-4 h-4"></i>
+                            Ajak Kolaborasi
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Minimalist Clapper/Profile Card -->
+                <div class="lg:col-span-4">
+                    <div class="relative rounded-3xl bg-charcoal border border-white/10 p-6 sm:p-8 space-y-6">
+                        <div class="flex items-center justify-between text-xs text-white/40 font-mono border-b border-white/10 pb-4">
+                            <span>SCENE 01 / TAKE 01</span>
+                            <span class="flex items-center gap-1.5 text-red-400">
+                                <span class="w-2 h-2 rounded-full bg-red-500 animate-ping"></span> REC
+                            </span>
+                        </div>
+                        <!-- Bingkai Foto Profil -->
+                        <div class="relative aspect-[4/5] w-full rounded-2xl overflow-hidden border border-white/10 bg-obsidian group">
+                            <img
+                                id="profilePhoto"
+                                src="1000350408.jpg"
+                                alt="Foto Profil Evan Basith"
+                                class="w-full h-full object-cover object-top"
+                                onerror="this.onerror=null; this.src='https://placehold.co/600x750/1A1A1E/F59E0B?text=Evan+Basith';"
+                            >
+                            <!-- Tombol Pilih Foto untuk Preview Langsung -->
+                            <label for="photoUpload" class="absolute bottom-3 right-3 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-obsidian/80 backdrop-blur-sm border border-white/20 text-xs text-offwhite hover:bg-amberaccent hover:text-obsidian transition-colors cursor-pointer">
+                                <i data-lucide="camera" class="w-3.5 h-3.5"></i>
+                                <span>Ganti Foto</span>
+                            </label>
+                            <input type="file" id="photoUpload" accept="image/*" class="hidden">
+                        </div>
+                        <div class="space-y-4">
+                            <div>
+                                <p class="text-xs uppercase tracking-widest text-white/40">Nama Lengkap</p>
+                                <p class="text-lg font-display font-bold mt-1">Evan Basith</p>
+                            </div>
+                            <div>
+                                <p class="text-xs uppercase tracking-widest text-white/40">Pendidikan</p>
+                                <p class="text-sm text-white/90 mt-1">SMKN 1 Panyingkiran — Jurusan Broadcast</p>
+                            </div>
+                            <div>
+                                <p class="text-xs uppercase tracking-widest text-white/40">Fokus & Minat</p>
+                                <div class="flex flex-wrap gap-2 mt-2">
+                                    <span class="px-2.5 py-1 rounded-lg bg-white/5 text-xs text-white/80">Content Creator</span>
+                                    <span class="px-2.5 py-1 rounded-lg bg-white/5 text-xs text-white/80">Aktor / Talent</span>
+                                    <span class="px-2.5 py-1 rounded-lg bg-white/5 text-xs text-white/80">Dokumenter</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tentang & Nilai Kerja -->
+        <section id="tentang" class="py-20 px-5 sm:px-8 border-b border-white/10">
+            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
+                <div class="md:col-span-4">
+                    <p class="text-xs font-mono uppercase tracking-widest text-amberaccent mb-2">01 / Profil</p>
+                    <h2 class="font-display font-bold text-3xl sm:text-4xl">Di Balik & Di Depan Layar.</h2>
+                </div>
+                <div class="md:col-span-8 space-y-6 text-white/75 text-base sm:text-lg leading-relaxed">
+                    <p>
+                        Berangkat dari latar belakang pendidikan <strong class="text-offwhite">Broadcast di SMKN 1 Panyingkiran</strong>, saya terbiasa bekerja dalam tim produksi, memahami alur pembuatan konten visual, hingga tampil langsung sebagai talent aktor dalam film pendek.
+                    </p>
+                    <p>
+                        Selain dunia kreatif, pengalaman bekerja sebagai <strong class="text-offwhite">barista dan mengelola laporan penjualan serta penghasilan bulanan cafe</strong> membentuk saya menjadi pribadi yang teliti, disiplin, dan dapat diandalkan dalam operasional harian.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4">
+                        <div class="p-5 rounded-2xl bg-charcoal border border-white/10">
+                            <i data-lucide="video" class="w-6 h-6 text-amberaccent mb-3"></i>
+                            <h3 class="font-semibold text-offwhite">Produksi Konten</h3>
+                            <p class="text-xs text-white/60 mt-1">Dokumentasi acara, seni budaya, & storytelling.</p>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-charcoal border border-white/10">
+                            <i data-lucide="sparkles" class="w-6 h-6 text-amberaccent mb-3"></i>
+                            <h3 class="font-semibold text-offwhite">Akting & Talent</h3>
+                            <p class="text-xs text-white/60 mt-1">Ekspresif dan berdedikasi untuk dunia seni peran.</p>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-charcoal border border-white/10">
+                            <i data-lucide="file-spreadsheet" class="w-6 h-6 text-amberaccent mb-3"></i>
+                            <h3 class="font-semibold text-offwhite">Teliti & Disiplin</h3>
+                            <p class="text-xs text-white/60 mt-1">Berpengalaman menyusun laporan keuangan cafe.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Karya & Proyek Unggulan -->
+        <section id="karya" class="py-20 px-5 sm:px-8 border-b border-white/10 bg-charcoal/40">
+            <div class="max-w-6xl mx-auto">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4">
+                    <div>
+                        <p class="text-xs font-mono uppercase tracking-widest text-amberaccent mb-2">02 / Karya Terpilih</p>
+                        <h2 class="font-display font-bold text-3xl sm:text-4xl">Dokumentasi & Film Pendek</h2>
+                    </div>
+                    <p class="text-sm text-white/50">Klik tombol untuk menyaksikan langsung di YouTube</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Karya 1: Dokumentasi Musik Oprek -->
+                    <article class="group rounded-3xl bg-charcoal border border-white/10 overflow-hidden hover:border-amberaccent/50 transition-all flex flex-col">
+                        <div class="relative aspect-video bg-obsidian flex items-center justify-center p-6 border-b border-white/10 overflow-hidden">
+                            <div class="absolute inset-0 bg-gradient-to-tr from-amberaccent/15 to-transparent opacity-60 group-hover:opacity-100 transition-opacity"></div>
+                            <div class="text-center relative z-10 space-y-2">
+                                <i data-lucide="music" class="w-10 h-10 text-amberaccent mx-auto"></i>
+                                <p class="font-display font-bold text-xl tracking-wide">KESENIAN MUSIK OPREK</p>
+                                <p class="text-xs text-white/60 font-mono">DESA KAPUTREN • JATITUJUH</p>
+                            </div>
+                        </div>
+                        <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between space-y-6">
+                            <div class="space-y-3">
+                                <div class="flex items-center gap-2 text-xs text-amberaccent font-medium">
+                                    <span class="px-2.5 py-1 rounded-full bg-amberaccent/10">Dokumenter Budaya</span>
+                                    <span class="px-2.5 py-1 rounded-full bg-white/5 text-white/70">Nesapa TV</span>
+                                </div>
+                                <h3 class="font-display font-bold text-2xl">Dokumentasi Kesenian Musik Oprek</h3>
+                                <p class="text-sm text-white/70 leading-relaxed">
+                                    Mengangkat dan mendokumentasikan kesenian tradisional musik Oprek di daerah Jatitujuh, Desa Kaputren. Tayang di kanal YouTube <strong class="text-offwhite">Nesapa TV</strong>.
+                                </p>
+                            </div>
+                            <a href="https://youtu.be/vY6OVi8vOsY?is=5AiKfvjguc0zAqfD" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-offwhite text-obsidian font-semibold text-sm hover:bg-amberaccent transition-colors">
+                                <i data-lucide="youtube" class="w-4 h-4"></i>
+                                Tonton di YouTube
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Karya 2: Short Movie -->
+                    <article class="group rounded-3xl bg-charcoal border border-white/10 overflow-hidden hover:border-amberaccent/50 transition-all flex flex-col">
+                        <div class="relative aspect-video bg-obsidian flex items-center justify-center p-6 border-b border-white/10 overflow-hidden">
+                            <div class="absolute inset-0 bg-gradient-to-tr from-white/10 to-transparent opacity-60 group-hover:opacity-100 transition-opacity"></div>
+                            <div class="text-center relative z-10 space-y-2">
+                                <i data-lucide="film" class="w-10 h-10 text-amberaccent mx-auto"></i>
+                                <p class="font-display font-bold text-xl tracking-wide">"HANYA SINGGAH DI DIRIKU"</p>
+                                <p class="text-xs text-white/60 font-mono">SHORT MOVIE • TALENT AKTOR</p>
+                            </div>
+                        </div>
+                        <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between space-y-6">
+                            <div class="space-y-3">
+                                <div class="flex items-center gap-2 text-xs text-amberaccent font-medium">
+                                    <span class="px-2.5 py-1 rounded-full bg-amberaccent/10">Talent / Aktor</span>
+                                    <span class="px-2.5 py-1 rounded-full bg-white/5 text-white/70">Film Pendek</span>
+                                </div>
+                                <h3 class="font-display font-bold text-2xl">Short Movie: Hanya Singgah Di Diriku</h3>
+                                <p class="text-sm text-white/70 leading-relaxed">
+                                    Berperan sebagai <strong class="text-offwhite">talent aktor</strong> dalam produksi film pendek berjudul <em>"Hanya Singgah Di Diriku"</em>. Pengalaman berharga yang memperkuat impian saya di dunia seni peran.
+                                </p>
+                            </div>
+                            <a href="https://youtu.be/vY6OVi8vOsY?is=5AiKfvjguc0zAqfD" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-offwhite text-obsidian font-semibold text-sm hover:bg-amberaccent transition-colors">
+                                <i data-lucide="youtube" class="w-4 h-4"></i>
+                                Tonton di YouTube
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pengalaman & Penghargaan -->
+        <section id="pengalaman" class="py-20 px-5 sm:px-8 border-b border-white/10">
+            <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-14">
+                <!-- Kolom Pengalaman -->
+                <div class="lg:col-span-7 space-y-8">
+                    <div>
+                        <p class="text-xs font-mono uppercase tracking-widest text-amberaccent mb-2">03 / Pengalaman</p>
+                        <h2 class="font-display font-bold text-3xl sm:text-4xl">Jejak Kerja & PKL</h2>
+                    </div>
+
+                    <div class="space-y-6 border-l border-white/15 pl-6 relative">
+                        <!-- Pengalaman 1 -->
+                        <div class="relative">
+                            <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-amberaccent ring-4 ring-obsidian"></span>
+                            <div class="p-6 rounded-2xl bg-charcoal border border-white/10 space-y-2">
+                                <span class="text-xs font-mono text-amberaccent">Industri Penyiaran</span>
+                                <h3 class="font-display font-bold text-xl">Praktek Kerja Lapangan (PKL) — SMTV</h3>
+                                <p class="text-sm text-white/70 leading-relaxed">
+                                    Mengikuti Praktek Kerja Lapangan di stasiun televisi SMTV untuk mengasah keterampilan produksi konten dan penyiaran. Memiliki dokumen penghargaan / sertifikat resmi PKL.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Pengalaman 2 -->
+                        <div class="relative">
+                            <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-white/40 ring
